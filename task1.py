@@ -81,10 +81,8 @@ def main():
     plt.imshow(transformed_rgb)
     plt.title('Transformed Image with Lines')
     plt.axis('off')  # 不显示坐标轴
-
     # 调整子图间距
     plt.tight_layout()
-
     # 保存合并的图像
     plt.savefig('task1_comparison_result.jpg', dpi=300, bbox_inches='tight')
 
